@@ -10,49 +10,64 @@ function App() {
       
       <section id="home" className="hero">
         <div className="hero-content">
-          <h2>Welcome to My Demo Website</h2>
-          <p>This is a demo website built with React to showcase basic components and structure.</p>
-          <button className="cta-button">Get Started</button>
+          <p className="intro">Hi, I am</p>
+          <h2>Harshita</h2>
+          <div className="title-wrapper">
+            <span className="line"></span>
+            <p className="description">Crafting exceptional digital experiences through code and design.</p>
+            <span className="line"></span>
+          </div>
+          <a href="#about" className="cta-button">Explore My Work</a>
         </div>
       </section>
       
-      <section id="about" className="about-us">
+      <section id="about" className="about-me">
         <div className="container">
-          <h2>About Us</h2>
-          <p>We are a demo company that creates amazing websites using React. Our mission is to provide high-quality web solutions that are both functional and beautiful.</p>
+          <div className="section-title">
+            <h2>About Me</h2>
+            <div className="underline"></div>
+          </div>
+          <p className="about-text">
+            I am a passionate developer dedicated to building high-quality web solutions that are both functional and visually stunning. With expertise in modern frameworks like React, I focus on creating seamless user experiences.
+          </p>
           <div className="features">
             <div className="feature">
-              <h3>Modern Design</h3>
-              <p>We use the latest design trends to create stunning websites.</p>
+              <div className="feature-icon">✨</div>
+              <h3>Modern UI/UX</h3>
+              <p>Designing interfaces that are intuitive, accessible, and aesthetically pleasing.</p>
             </div>
             <div className="feature">
-              <h3>Responsive</h3>
-              <p>Our websites work perfectly on all devices and screen sizes.</p>
+              <div className="feature-icon">📱</div>
+              <h3>Responsive Design</h3>
+              <p>Ensuring every project looks perfect on smartphones, tablets, and desktops.</p>
             </div>
             <div className="feature">
-              <h3>Fast Performance</h3>
-              <p>Optimized code ensures your website loads quickly.</p>
+              <div className="feature-icon">⚡</div>
+              <h3>Optimization</h3>
+              <p>Writing clean, efficient code to deliver lightning-fast performance.</p>
             </div>
           </div>
         </div>
       </section>
       
-      <section id="contact" className="contact-us">
+      <section id="contact" className="contact-me">
         <div className="container">
-          <h2>Contact Us</h2>
-          <p>Get in touch with us for any inquiries or questions.</p>
+          <div className="section-title">
+            <h2>Get In Touch</h2>
+            <div className="underline"></div>
+          </div>
+          <p className="contact-text">Have a project in mind? Let's build something amazing together.</p>
           <form className="contact-form">
-            <div className="form-group">
-              <label htmlFor="name">Name:</label>
-              <input type="text" id="name" name="name" required />
+            <div className="form-row">
+              <div className="form-group">
+                <input type="text" id="name" name="name" placeholder="Your Name" required />
+              </div>
+              <div className="form-group">
+                <input type="email" id="email" name="email" placeholder="Your Email" required />
+              </div>
             </div>
             <div className="form-group">
-              <label htmlFor="email">Email:</label>
-              <input type="email" id="email" name="email" required />
-            </div>
-            <div className="form-group">
-              <label htmlFor="message">Message:</label>
-              <textarea id="message" name="message" rows="5" required></textarea>
+              <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
             </div>
             <button type="submit" className="submit-button">Send Message</button>
           </form>
